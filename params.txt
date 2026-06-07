@@ -1,0 +1,6 @@
+python train_2.py --model_name resnet50 --data_path ./data_split --epochs 20 --batch_size 64 --lr 1e-4
+python train_2.py --model_name mobilenet --data_path ./data_split --epochs 20 --batch_size 64 --lr 1e-3
+python train_2.py --model_name efficientnet --data_path ./data_split --epochs 25 --batch_size 48 --lr 5e-5
+python train_2.py --model_name vit --data_path ./data_split --epochs 50 --batch_size 16 --lr 1e-5
+
+predict_random

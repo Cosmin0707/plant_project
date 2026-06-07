@@ -1,0 +1,39 @@
+bleach @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_bleach_1770719370/work
+brotlicffi @ file:///home/task_176496126216915/conda-bld/brotlicffi_1764961310969/work
+certifi @ file:///home/conda/feedstock_root/build_artifacts/certifi_1772001073725/work/certifi
+cffi @ file:///home/task_176183215235376/conda-bld/cffi_1761832773734/work
+charset-normalizer @ file:///home/task_176174480956840/conda-bld/charset-normalizer_1761744822896/work
+filelock @ file:///home/task_176943957172477/croot/filelock_1769440496252/work
+gmpy2 @ file:///home/task_176474799776688/conda-bld/gmpy2_1764748047044/work
+idna @ file:///home/task_176191178300919/conda-bld/idna_1761911982343/work
+Jinja2 @ file:///croot/jinja2_1741710844255/work
+kaggle @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_kaggle_1775701813/work
+kagglesdk @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_kagglesdk_1775697272/work
+MarkupSafe @ file:///croot/markupsafe_1738584038848/work
+mkl-service==2.4.0
+mkl_fft @ file:///io/mkl313/mkl_fft_1730824109137/work
+mkl_random @ file:///io/mkl313/mkl_random_1730823916628/work
+mpmath @ file:///croot/mpmath_1690848262763/work
+networkx @ file:///home/task_176537858778399/conda-bld/networkx_1765378626589/work
+numpy @ file:///croot/numpy_and_numpy_base_1725470312869/work/dist/numpy-2.0.1-cp311-cp311-linux_x86_64.whl#sha256=372b9067cf9c96d8662c6f20ef49eeda43f0f8d2f074820224c954d8d8fae7bc
+packaging==26.0
+pillow @ file:///home/task_177247536631345/croot/pillow_1772475405729/work
+protobuf @ file:///home/conda/feedstock_root/build_artifacts/protobuf_1773265043784/work/bazel-bin/python/dist/protobuf-6.33.5-cp311-abi3-linux_x86_64.whl#sha256=c29f1465f5adb68e9b41cf1b715799f4e5d274e0d26925295905d32a53d5bd29
+pycparser @ file:///home/task_177495969596206/croot/pycparser_1774959719046/work
+PySocks @ file:///home/task_176175228059944/conda-bld/pysocks_1761753009523/work
+python-dateutil @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_python-dateutil_1751104122/work
+python-slugify @ file:///home/conda/feedstock_root/build_artifacts/python-slugify_1733756245724/work
+PyYAML @ file:///home/task_176346545528585/conda-bld/pyyaml_1763465495007/work
+requests @ file:///home/task_177506600360042/croot/requests_1775066067559/work
+six @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_six_1753199211/work
+split-folders==0.6.1
+sympy @ file:///home/task_176476213407811/conda-bld/sympy_1764762918097/work
+text-unidecode @ file:///home/conda/feedstock_root/build_artifacts/text-unidecode_1733749896243/work
+torch==2.5.1
+torchaudio==2.5.1
+torchvision==0.20.1
+tqdm @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_tqdm_1770153424/work
+triton==3.1.0
+typing_extensions @ file:///croot/typing_extensions_1756280817316/work
+urllib3 @ file:///home/task_176781010927466/croot/urllib3_1767810311566/work
+webencodings @ file:///home/conda/feedstock_root/build_artifacts/webencodings_1733236011802/work
